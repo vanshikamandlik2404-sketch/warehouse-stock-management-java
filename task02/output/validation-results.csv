@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,17 applied; 7 rejected for insufficient stock; no negative balance,applied=17 rejected=7,PASS,output/test-run.txt line 1; movement-log.csv; balances.csv
+T02,Missing or empty input,Rejected: quantity is missing,REJECTED - quantity is missing,PASS,output/test-run.txt line 2
+T03,Constraint violation,Rejected: insufficient stock; balance stays 10,"REJECTED - insufficient stock: available 10, requested 999 | balance before=10 after=10",PASS,output/test-run.txt line 3
